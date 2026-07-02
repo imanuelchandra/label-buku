@@ -11,7 +11,7 @@ use SLiMS\Plugins;
 
 $plugin = Plugins::getInstance();
 
-Plugins::getInstance()->registerAutoload(__DIR__);
+//Plugins::getInstance()->registerAutoload(__DIR__);
 
 $path =  __DIR__ . '/pages/label_print.php';
  // Make default group menu
