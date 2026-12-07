@@ -219,9 +219,23 @@ if (isset($_GET['action']) AND $_GET['action'] == 'print') {
             // $sliced_label = explode(" ", $labell);
             //foreach ($sliced_label as $slice_label_item) {
 
-                $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[0] ?? ' '.'<br /></div>';
-                $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[1] ?? ' '.'<br /></div>';
-                $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[2] ?? ' '.'<br /></div>';
+                // $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[0] ?? ' '.'<br /></div>';
+                // $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[1] ?? ' '.'<br /></div>';
+                // $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[2] ?? ' '.'<br /></div>';
+
+              if(!empty($sliced_label[0])){
+               $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-top: 9px; margin-bottom: 0.5px;">'.$sliced_label[0].'<br /></div>';
+              }
+              if(!empty($sliced_label[1])){
+               $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[1].'<br /></div>';
+              }else{
+                $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">-<br /></div>';
+              }
+              if(!empty($sliced_label[2])){
+                $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 9px;">'.$sliced_label[2].'<br /></div>';
+              }
+
+                
             //}
             if ($label[1] == "Buku Acara") {
                 $bg_color = '#008000';
