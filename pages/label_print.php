@@ -219,9 +219,9 @@ if (isset($_GET['action']) AND $_GET['action'] == 'print') {
             // $sliced_label = explode(" ", $labell);
             //foreach ($sliced_label as $slice_label_item) {
 
-                $html_str .= '<div style="font-size: 11pt; font-weight: bold;">'.$sliced_label[0].'<br /></div>';
-                $html_str .= '<div style="font-size: 11pt; font-weight: bold;">'.$sliced_label[1].'<br /></div>';
-                $html_str .= '<div style="font-size: 11pt; font-weight: bold;">'.$sliced_label[2].'<br /></div>';
+                $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[0] ?? ' '.'<br /></div>';
+                $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[1] ?? ' '.'<br /></div>';
+                $html_str .= '<div style="font-size: 11pt; font-weight: bold; margin-bottom: 0.5px;">'.$sliced_label[2] ?? ' '.'<br /></div>';
             //}
             if ($label[1] == "Buku Acara") {
                 $bg_color = '#008000';
@@ -231,8 +231,8 @@ if (isset($_GET['action']) AND $_GET['action'] == 'print') {
                 $bg_color = '#008000';
                 $border_color = '#8FBC8F';
             } elseif($label[1] == "Bunga Rampai (Book Chapter)") {
-                $bg_color = '#008000';
-                $border_color = '#90EE90';
+                $bg_color = '#FFD700';
+                $border_color = '#FF0000';
             } elseif($label[1] == "Diktat Kuliah"){
                 $bg_color = '#008000';
                 $border_color = '#98FB98';
@@ -252,7 +252,7 @@ if (isset($_GET['action']) AND $_GET['action'] == 'print') {
                 $bg_color = '#008000';
                 $border_color = '#00FA9A';
             }elseif($label[1] == "Prosiding"){
-                $bg_color = '#008000';
+                $bg_color = '#FFD700';
                 $border_color = '#FF8C00';
             }elseif($label[1] == "Referensi Bibliografi"){
                 $bg_color = '#FFD700';
@@ -285,13 +285,13 @@ if (isset($_GET['action']) AND $_GET['action'] == 'print') {
                 $bg_color = '#FFD700';
                 $border_color = '#FF0000';
             }elseif($label[1] == "Skripsi"){
-                $bg_color = '#008000';
+                $bg_color = '#FFD700';
                 $border_color = '#8B0000';
             }elseif($label[1] == "Kultural"){
                 $bg_color = '#1E90FF';
                 $border_color = '#6495ED';
             }elseif($label[1] == "Renungan Harian"){
-                $bg_color = '#800000';
+                $bg_color = '#008000';
                 $border_color = '#800080';
             }elseif($label[1] == "Renungan Tematik"){
                 $bg_color = '#008000';
@@ -302,6 +302,12 @@ if (isset($_GET['action']) AND $_GET['action'] == 'print') {
             }elseif($label[1] == "Kesaksian"){
                 $bg_color = '#008000';
                 $border_color = '#FFFFE0';
+            }elseif($label[1] == "Buku Kerja Teologi Praktis"){
+                $bg_color = '#FFD700';
+                $border_color = '#FF4500';
+            }elseif($label[1] == "Buku Panduan Pemuridan"){
+                $bg_color = '#FFD700';
+                $border_color = '#FF4500';
             }
 
             if(!empty($label[1])){
